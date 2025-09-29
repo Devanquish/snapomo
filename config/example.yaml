@@ -1,0 +1,13 @@
+device: "desktop-1366x768"
+scroll:
+  main_seconds: 44
+  page_seconds: 24
+limits:
+  header_links: 12
+  footer_links: 12
+  max_pages: 18
+  max_depth: 2
+sites:
+  - slug: "openai"
+    url: "https://openai.com/"
+overrides: []

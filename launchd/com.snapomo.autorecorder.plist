@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.snapomo.autorecorder</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>${HOME}/Desktop/snapomo/scripts/run_semiannual.sh</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>CONFIG_PATH</key>
+    <string>${HOME}/Desktop/snapomo/config/example.yaml</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict>
+      <key>Month</key>
+      <integer>1</integer>
+      <key>Day</key>
+      <integer>1</integer>
+      <key>Hour</key>
+      <integer>3</integer>
+      <key>Minute</key>
+      <integer>0</integer>
+    </dict>
+    <dict>
+      <key>Month</key>
+      <integer>7</integer>
+      <key>Day</key>
+      <integer>1</integer>
+      <key>Hour</key>
+      <integer>3</integer>
+      <key>Minute</key>
+      <integer>0</integer>
+    </dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>${HOME}/Library/Logs/snapomo-autorecorder.log</string>
+  <key>StandardErrorPath</key>
+  <string>${HOME}/Library/Logs/snapomo-autorecorder.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
